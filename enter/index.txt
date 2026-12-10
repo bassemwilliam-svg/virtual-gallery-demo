@@ -1,0 +1,18 @@
+1:"$Sreact.fragment"
+2:I[7705,["310","static/chunks/310-909902418732046c.js","499","static/chunks/499-18128617abb5c32d.js","177","static/chunks/app/layout-bde56a3ea0726d7d.js"],"LocalI18n"]
+3:I[3515,[],""]
+4:I[4983,[],""]
+5:I[8772,["362","static/chunks/362-9fd2cd6845cb4efd.js","499","static/chunks/499-18128617abb5c32d.js","345","static/chunks/app/not-found-4b09beefa9d01141.js"],"default"]
+6:I[5896,["976","static/chunks/5c9a416f-ca30c346055aa9cf.js","343","static/chunks/bed3c038-072a1fd07c5deae3.js","310","static/chunks/310-909902418732046c.js","362","static/chunks/362-9fd2cd6845cb4efd.js","499","static/chunks/499-18128617abb5c32d.js","515","static/chunks/515-b1cc8c43b2d52db9.js","395","static/chunks/app/enter/page-a3833bf20460ef4a.js"],"LocalEnter"]
+7:I[3106,[],"OutletBoundary"]
+9:I[8519,[],"AsyncMetadataOutlet"]
+b:I[3106,[],"ViewportBoundary"]
+d:I[3106,[],"MetadataBoundary"]
+e:"$Sreact.suspense"
+10:I[9489,[],""]
+:HL["/virtual-gallery-demo/_next/static/css/5579ef00e60ca95b.css","style"]
+0:{"P":null,"b":"hp1i1ZAlEkT952lqPPGxo","p":"/virtual-gallery-demo","c":["","enter",""],"i":false,"f":[[["",{"children":["enter",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/virtual-gallery-demo/_next/static/css/5579ef00e60ca95b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var l=localStorage.getItem('vg_lang')||(/^ar\\b/i.test(navigator.language)?'ar':'en');if(l==='ar'){var d=document.documentElement;d.lang='ar';d.dir='rtl';d.setAttribute('data-vg-wait','')}}catch(e){}"}}],["$","style",null,{"children":"html[data-vg-wait] body{opacity:0}"}]]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":["enter",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{}],null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+8:null
+a:{"metadata":[["$","title","0",{"children":"Virtual Gallery"}],["$","meta","1",{"name":"description","content":"A gallery for every artist. Concept demo."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+f:"$a:metadata"
